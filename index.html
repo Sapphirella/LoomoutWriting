@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>炉猫写作 Loomout</title>
+<meta name="description" content="炉猫写作 Loomout — 本地优先、极速丝滑的沉浸式写作系统">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='26' fill='%238C2C34'/><text x='50' y='70' font-size='54' text-anchor='middle' fill='%23FBF3E6' font-family='serif'>炉</text></svg>">
+<link rel="preload" href="fonts/LXGWWenKai-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/app.css?v=9">
+</head>
+<body>
+
+<!-- 启动页 -->
+<div id="launch" class="view launch"></div>
+
+<!-- 主界面 -->
+<div id="app" class="view app hidden">
+  <header id="topbar" class="glass"></header>
+  <main id="editor-wrap">
+    <div id="editor-area">
+      <textarea id="editor" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" placeholder="在这里开始写作……"></textarea>
+      <div id="preview" class="hidden"></div>
+    </div>
+  </main>
+  <nav id="dock" class="glass"></nav>
+  <aside id="dock-panel" class="glass hidden"></aside>
+</div>
+
+<div id="toast-root"></div>
+<div id="modal-root"></div>
+
+<script src="lib/jszip.min.js"></script>
+<script src="lib/marked.min.js"></script>
+<script src="lib/mammoth.browser.min.js"></script>
+<script src="js/storage.js?v=9"></script>
+<script src="js/fountain.js?v=9"></script>
+<script src="js/parse.js?v=9"></script>
+<script src="js/typeset.js?v=9"></script>
+<script src="js/backup.js?v=9"></script>
+<script src="js/history.js?v=9"></script>
+<script src="js/diff.js?v=9"></script>
+<script src="js/books.js?v=9"></script>
+<script src="js/editor.js?v=9"></script>
+<script src="js/ui.js?v=9"></script>
+<script src="js/plugins.js?v=9"></script>
+<script src="js/main.js?v=9"></script>
+</body>
+</html>
